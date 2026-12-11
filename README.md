@@ -7,6 +7,9 @@ It handles DPI connected using optical splitter or port mirroring (**Passive DPI
 
 **Windows 7, 8, 8.1, 10 or 11** with administrator privileges required.
 
+> **This fork ([srxnvseid/GoodbyeDPI](https://github.com/srxnvseid/GoodbyeDPI))** adds a one-click autostart + ON/OFF launcher.  
+> **Download:** [GoodbyeDPI 0.2.3rc2 + ON-OFF launcher (v0.2.3rc2-onoff)](https://github.com/srxnvseid/GoodbyeDPI/releases/tag/v0.2.3rc2-onoff). Unpack, double-click **GoodbyeDPI ON-OFF.exe**, and click Yes once. Then it starts with Windows; double-click again to turn it off or on. Details: [launcher/README.md](launcher/README.md) · [CHANGELOG.md](CHANGELOG.md)
+
 # Quick start
 
 * **For Russia**: Download [latest version from Releases page](https://github.com/ValdikSS/GoodbyeDPI/releases), unpack the file and run **1_russia_blacklist_dnsredir.cmd** script.
@@ -154,6 +157,8 @@ Modify them according to your own needs.
 ## One-click autostart launcher
 
 [`launcher/`](launcher/README.md) contains `GoodbyeDPI ON-OFF.exe` (C# source + build script, no SDK needed). Put it in the release folder and double-click it: the first time, it asks for admin once and installs the service for its current folder; after that, each double-click turns GoodbyeDPI on or off without a console window or an admin prompt. If the folder is moved, it repairs the service automatically.
+
+Ready-to-use download: [v0.2.3rc2-onoff release](https://github.com/srxnvseid/GoodbyeDPI/releases/tag/v0.2.3rc2-onoff).
 
 # Known issues
 
