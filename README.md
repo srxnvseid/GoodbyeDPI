@@ -151,6 +151,10 @@ Check examples in `service_install_russia_blacklist.cmd`, `service_install_russi
 
 Modify them according to your own needs.
 
+## One-click autostart launcher
+
+[`launcher/`](launcher/README.md) contains `GoodbyeDPI ON-OFF.exe` (C# source + build script, no SDK needed). Put it in the release folder and double-click it: the first time, it asks for admin once and installs the service for its current folder; after that, each double-click turns GoodbyeDPI on or off without a console window or an admin prompt. If the folder is moved, it repairs the service automatically.
+
 # Known issues
 
 * Horribly outdated Windows 7 installations are not able to load WinDivert driver due to missing support for SHA256 digital signatures. Install KB3033929 [x86](https://www.microsoft.com/en-us/download/details.aspx?id=46078)/[x64](https://www.microsoft.com/en-us/download/details.aspx?id=46148), or better, update the whole system using Windows Update.
